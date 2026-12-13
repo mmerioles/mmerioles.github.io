@@ -1,56 +1,37 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact · Matthew Merioles</title>
+    <link rel="icon" type="image/svg+xml" href="assets/switch.svg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Klee+One&display=swap" rel="stylesheet">
-
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact — Matthew Merioles</title>
-    <link rel="icon" type="image/svg+xml" href="./assets/switch.svg">
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="mediaqueries.css">
 </head>
-
-<body class="fade-in-content">
-    <nav class="container-nav">
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="site-name" href="index.html">Matthew Merioles</a>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="music.html">Music</a></li>
+          <li><a href="recipes.html">Recipes</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main id="main">
+      <h1>Contact</h1>
       <ul>
-        <li><a href="index.html" tr="tr_home">Home</a></li>
-        <li><a href="about.html" tr="tr_about">About</a></li>
-        <li><a href="projects.html" tr="tr_projects">Projects</a></li>
-        <li><a href="contact.html" tr="tr_contact">Contact</a></li>
+        <li>Email: <a href="mailto:matthewmerioles@yahoo.com">matthewmerioles@yahoo.com</a></li>
+        <li>LinkedIn: <a href="https://www.linkedin.com/in/mmerioles">linkedin.com/in/mmerioles</a></li>
+        <li>GitHub: <a href="https://github.com/mmerioles">github.com/mmerioles</a></li>
       </ul>
-    </nav>
-
-    <section id="contact">
-    <div class="contact-layout">
-        <header class="contact-header">
-        <h1 class="title" tr="tr_contact">Contact</h1>
-        <p class="contact-subtitle" tr="tr_contact_sub">
-            I'm always open to new project ideas, collaborations, or just a friendly chat!
-        </p>
-        </header>
-
-        <div class="contact-card">
-        <p>
-            Email:
-            <a href="mailto:matthewmerioles@yahoo.com" tr="tr_mail">
-            matthewmerioles@yahoo.com
-            </a>
-        </p>
-        <p>
-            LinkedIn:
-            <a href="https://www.linkedin.com/in/mmerioles" tr="tr_linkedin">
-            linkedin.com/in/mmerioles
-            </a>
-        </p>
-        </div>
-    </div>
-    </section>
-
-
-    <footer></footer>
-    <script src="script.js"></script>
+    </main>
 </body>
 </html>

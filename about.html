@@ -1,132 +1,69 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About · Matthew Merioles</title>
+    <link rel="icon" type="image/svg+xml" href="assets/switch.svg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Klee+One&display=swap" rel="stylesheet">
-
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About — Matthew Merioles</title>
-    <link rel="icon" type="image/svg+xml" href="./assets/switch.svg">
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="mediaqueries.css">
 </head>
-
-<body class="fade-in-content">
-    <nav class="container-nav">
-      <ul>
-        <li><a href="index.html" tr="tr_home">Home</a></li>
-        <li><a href="about.html" tr="tr_about">About</a></li>
-        <li><a href="projects.html" tr="tr_projects">Projects</a></li>
-        <li><a href="contact.html" tr="tr_contact">Contact</a></li>
-      </ul>
-    </nav>
-
-    <section id="about">
-
-      <div class="about-layout">
-        <header class="about-header">
-          <h1 class="title" tr="tr_about">About</h1>
-          <p class="projects-subtitle">
-            Focused on networking, embedded linux, and infrastructure automation.
-          </p>
-        </header>
-
-        <section class="timeline">
-          <ul class="timeline-list">
-
-            <li class="timeline-item">
-              <div class="timeline-date">
-                <span class="timeline-range">Jul 2026 — Current</span>
-                <span class="timeline-duration" id="current-role-duration" data-start="2026-07-01">Current</span>
-              </div>
-              <div class="timeline-panel">
-                <h3 class="timeline-role">Senior Engineer</h3>
-                <p class="timeline-company">Qualcomm</p>
-                <p class="timeline-text">
-                  Design and validate embedded Linux compute platforms, collaborating across software, hardware, and systems teams to ensure reliable platform integration and performance.
-                </p>
-              </div>
-            </li>
-
-            <li class="timeline-item">
-              <div class="timeline-date">
-                <span class="timeline-range">Nov 2025 — Jul 2026</span>
-                <span class="timeline-duration">9 mos</span>
-              </div>
-              <div class="timeline-panel">
-                <h3 class="timeline-role">Electrical Engineer</h3>
-                <p class="timeline-company">Northrop Grumman</p>
-                <p class="timeline-text">
-                  Built network automation workflows and CI/CD pipelines using Python, Ansible, and Jinja2 while supporting EVPN/VXLAN data center infrastructure and network virtualization.
-                </p>
-              </div>
-            </li>
-
-            <li class="timeline-item">
-              <div class="timeline-date">
-                <span class="timeline-range">Sep 2024 — Nov 2025</span>
-                <span class="timeline-duration">1 yr 3 mos</span>
-              </div>
-              <div class="timeline-panel">
-                <h3 class="timeline-role">Associate Electrical Engineer</h3>
-                <p class="timeline-company">Northrop Grumman</p>
-                <p class="timeline-text">
-                  Developed network observability and telemetry solutions using Grafana, InfluxDB, Telegraf, LibreNMS, and SuzieQ to monitor infrastructure health and configuration state.
-                </p>
-              </div>
-            </li>
-
-            <li class="timeline-item">
-              <div class="timeline-date">
-                <span class="timeline-range">Jun 2023 — Aug 2023</span>
-                <span class="timeline-duration">3 mos</span>
-              </div>
-              <div class="timeline-panel">
-                <h3 class="timeline-role">Electronics & Payloads Intern</h3>
-                <p class="timeline-company">Northrop Grumman</p>
-                <p class="timeline-text">
-                  Developed Python automation tools that reduced network configuration compliance checks from hours to minutes while supporting enterprise network infrastructure deployment.
-                </p>
-              </div>
-            </li>
-
-            <li class="timeline-item">
-              <div class="timeline-date">
-                <span class="timeline-range">Jun 2022 — Aug 2022</span>
-                <span class="timeline-duration">3 mos</span>
-              </div>
-              <div class="timeline-panel">
-                <h3 class="timeline-role">Electronics & Payloads Intern</h3>
-                <p class="timeline-company">Northrop Grumman</p>
-                <p class="timeline-text">
-                  Built and tested virtual network topologies using Cisco Modeling Labs and created automation scripts to streamline engineering workflows.
-                </p>
-              </div>
-            </li>
-
-            <li class="timeline-item">
-              <div class="timeline-date">
-                <span class="timeline-range">Jun 2019 — Aug 2019</span>
-                <span class="timeline-duration">3 mos</span>
-              </div>
-              <div class="timeline-panel">
-                <h3 class="timeline-role">Electrical Engineering Intern</h3>
-                <p class="timeline-company">Boeing</p>
-                <p class="timeline-text">
-                  Developed LabVIEW automation for environmental testing and failure analysis of aerospace electronic components, supporting engineering validation and product reliability.
-                </p>
-              </div>
-            </li>
-
-          </ul>
-        </section>
-      </div>
-
-    </section>
-
-    <footer></footer>
-    <script src="script.js"></script>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="site-name" href="index.html">Matthew Merioles</a>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="music.html">Music</a></li>
+          <li><a href="recipes.html">Recipes</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main id="main">
+      <h1>About</h1>
+      <p>Focused on networking, embedded Linux, and infrastructure automation.</p>
+      <p><a href="assets/Resume_MMerioles_20260714.pdf">Resume (PDF)</a></p>
+      <section aria-labelledby="experience-heading">
+        <h2 id="experience-heading">Experience</h2>
+        <ul class="entry-list">
+          <li>
+            <h3>Senior Engineer · Qualcomm</h3>
+            <p class="meta">Jul 2026 to Current</p>
+            <p>Design and validate embedded Linux compute platforms, collaborating across software, hardware, and systems teams to ensure reliable platform integration and performance.</p>
+          </li>
+          <li>
+            <h3>Electrical Engineer · Northrop Grumman</h3>
+            <p class="meta">Nov 2025 to Jul 2026</p>
+            <p>Built network automation workflows and CI/CD pipelines using Python, Ansible, and Jinja2 while supporting EVPN/VXLAN data center infrastructure and network virtualization.</p>
+          </li>
+          <li>
+            <h3>Associate Electrical Engineer · Northrop Grumman</h3>
+            <p class="meta">Sep 2024 to Nov 2025</p>
+            <p>Developed network observability and telemetry solutions using Grafana, InfluxDB, Telegraf, LibreNMS, and SuzieQ to monitor infrastructure health and configuration state.</p>
+          </li>
+          <li>
+            <h3>Electronics &amp; Payloads Intern · Northrop Grumman</h3>
+            <p class="meta">Jun 2023 to Aug 2023</p>
+            <p>Developed Python automation tools that reduced network configuration compliance checks from hours to minutes while supporting enterprise network infrastructure deployment.</p>
+          </li>
+          <li>
+            <h3>Electronics &amp; Payloads Intern · Northrop Grumman</h3>
+            <p class="meta">Jun 2022 to Aug 2022</p>
+            <p>Built and tested virtual network topologies using Cisco Modeling Labs and created automation scripts to streamline engineering workflows.</p>
+          </li>
+          <li>
+            <h3>Electrical Engineering Intern · Boeing</h3>
+            <p class="meta">Jun 2019 to Aug 2019</p>
+            <p>Developed LabVIEW automation for environmental testing and failure analysis of aerospace electronic components, supporting engineering validation and product reliability.</p>
+          </li>
+        </ul>
+      </section>
+    </main>
 </body>
 </html>
